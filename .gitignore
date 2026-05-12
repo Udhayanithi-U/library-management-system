@@ -1,0 +1,9 @@
+library_management
+library_management.exe
+main.exe
+books.dat
+members.dat
+borrow_records.dat
+build/
+.vscode/
+.idea/
